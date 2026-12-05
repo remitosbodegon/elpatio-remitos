@@ -241,5 +241,14 @@
     "cantidad": 5,
     "recibe": "LUCIANO",
     "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0028.pdf"
+  },
+  {
+    "numero": 29,
+    "fecha": "05/12/2026",
+    "empresa": "LMAB",
+    "telefono": "+5491149493098",
+    "cantidad": 5,
+    "recibe": "LUCIANO",
+    "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0029.pdf"
   }
 ]
