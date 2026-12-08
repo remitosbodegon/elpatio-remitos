@@ -250,5 +250,14 @@
     "cantidad": 16,
     "recibe": "Cintia ayelen aguirre ",
     "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0034.pdf"
+  },
+  {
+    "numero": 35,
+    "fecha": "08/12/2026",
+    "empresa": "LMAB",
+    "telefono": "+5491149493098",
+    "cantidad": 5,
+    "recibe": "Gaston",
+    "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0035.pdf"
   }
 ]
