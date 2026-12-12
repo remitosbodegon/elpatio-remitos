@@ -331,5 +331,14 @@
     "cantidad": 4,
     "recibe": "Gaston",
     "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0043.pdf"
+  },
+  {
+    "numero": 44,
+    "fecha": "12/12/2026",
+    "empresa": "AVG",
+    "telefono": "2996101098",
+    "cantidad": 17,
+    "recibe": "Cintia ayelen aguirre ",
+    "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0044.pdf"
   }
 ]
