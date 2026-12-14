@@ -358,5 +358,14 @@
     "cantidad": 17,
     "recibe": "Cristian colantuono ",
     "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0046.pdf"
+  },
+  {
+    "numero": 47,
+    "fecha": "14/12/2026",
+    "empresa": "AVG",
+    "telefono": "2996101098",
+    "cantidad": 15,
+    "recibe": "Cintia",
+    "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0047.pdf"
   }
 ]
