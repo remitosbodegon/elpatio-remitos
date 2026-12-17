@@ -403,5 +403,14 @@
     "cantidad": 4,
     "recibe": "Elias",
     "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0051.pdf"
+  },
+  {
+    "numero": 52,
+    "fecha": "17/12/2026",
+    "empresa": "LMAB",
+    "telefono": "+5491149493098",
+    "cantidad": 4,
+    "recibe": "Gaston",
+    "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0052.pdf"
   }
 ]
