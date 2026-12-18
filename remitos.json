@@ -430,5 +430,14 @@
     "cantidad": 4,
     "recibe": "Mauro ",
     "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0054.pdf"
+  },
+  {
+    "numero": 55,
+    "fecha": "18/12/2026",
+    "empresa": "AVG",
+    "telefono": "2996101098",
+    "cantidad": 16,
+    "recibe": "Cinta ",
+    "pdf_url": "https://remitosbodegon.github.io/elpatio-remitos/ElPatioRemitos_remito_0055.pdf"
   }
 ]
